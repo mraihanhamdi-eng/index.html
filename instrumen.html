@@ -27,6 +27,10 @@
             box-sizing: border-box;
         }
 
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
             background-color: var(--bg-dark);
             color: var(--text-white);
@@ -137,6 +141,7 @@
 
         .section-block {
             margin-bottom: 2.25rem;
+            scroll-margin-top: 75px;
         }
 
         .section-title {
@@ -232,6 +237,19 @@
         .vizmind-tag {
             color: var(--accent-yellow);
             font-weight: 700;
+        }
+
+        .jump-link {
+            color: var(--accent-yellow);
+            font-weight: 700;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            cursor: pointer;
+            transition: opacity 0.2s ease;
+        }
+
+        .jump-link:hover {
+            opacity: 0.8;
         }
 
         /* Slot Video Tunggal (YouTube Shorts Responsif) */
@@ -389,7 +407,7 @@
             <button class="nav-btn" onclick="filterSection('kunci', this)">1. Kunci Kontak</button>
             <button class="nav-btn" onclick="filterSection('indikator', this)">2. Lampu Indikator</button>
             <button class="nav-btn" onclick="filterSection('panel', this)">3. Panel Meter</button>
-            <button class="nav-btn" onclick="filterSection('mfd', this)">4. Multifunction Display</button>
+            <button class="nav-btn" id="nav-mfd" onclick="filterSection('mfd', this)">4. Multifunction Display</button>
             <button class="nav-btn" onclick="filterSection('kontrol', this)">5. Kontrol Kemudi</button>
             <button class="nav-btn" onclick="filterSection('fitur', this)">6. Fitur</button>
         </div>
@@ -552,7 +570,7 @@
                         <h3>3.d. Indikator VVA</h3>
                         <span class="badge">VVA SYSTEM</span>
                     </div>
-                    <p><em>(Variable Valve Actuation)</em> Menyala saat sistem katup variabel beralih ke rentang kecepatan tinggi untuk menjaga efisiensi bahan bakar dan akselerasi.</p>
+                    <p>Menyala saat sistem katup variabel beralih ke rentang kecepatan tinggi untuk menjaga efisiensi bahan bakar dan akselerasi.</p>
                 </div>
 
                 <div class="card">
@@ -568,13 +586,13 @@
                         <h3>3.f. Multifunction Display</h3>
                         <span class="badge">BAGIAN 4</span>
                     </div>
-                    <p>Layar informasi digital multifungsi pada panel instrumen yang menyajikan data perjalanan, konsumsi bahan bakar, hingga pengaturan kecerahan layar. Penjelasan lengkap mengenai setiap mode tampilan beserta simulator tombol <strong>SELECT</strong> dan <strong>RESET</strong> dijelaskan secara terpisah pada bagian <strong>4. Multifunction Display</strong>.</p>
+                    <p>Penjelasan lengkap mengenai setiap mode MULTIFUNCTION DISPLAY dijelaskan pada Bagian 4 (selanjutnya). <a href="#bagian-mfd" class="jump-link" onclick="jumpToMfd(event)">CLICK HERE</a> untuk lompat ke bagian tersebut.</p>
                 </div>
             </div>
         </section>
 
         <!-- BAGIAN 4: MULTIFUNCTION DISPLAY -->
-        <section class="section-block" data-category="mfd">
+        <section class="section-block" id="bagian-mfd" data-category="mfd">
             <h2 class="section-title">4. Multifunction Display</h2>
             <div class="grid">
                 <div class="card full-span">
@@ -804,6 +822,17 @@
                 simulator.classList.remove('hidden');
             } else {
                 simulator.classList.add('hidden');
+            }
+        }
+
+        // Lompat langsung ke Bagian 4. Multifunction Display
+        function jumpToMfd(event) {
+            event.preventDefault();
+            const mfdNavBtn = document.getElementById('nav-mfd');
+            filterSection('mfd', mfdNavBtn);
+            const targetSection = document.getElementById('bagian-mfd');
+            if (targetSection) {
+                targetSection.scrollIntoView({ behavior: 'smooth' });
             }
         }
 

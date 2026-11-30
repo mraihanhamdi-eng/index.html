@@ -165,14 +165,21 @@
             background-color: var(--bg-card);
             border: 1px solid var(--border-color);
             padding: 1.15rem;
-            transition: transform 0.2s ease, border-color 0.2s ease;
+            transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.3s ease;
             position: relative;
+            scroll-margin-top: 85px;
         }
 
         .card:hover {
             transform: translateY(-2px);
             border-color: var(--accent-yellow);
             background-color: var(--bg-card-hover);
+        }
+
+        .card.card-highlight {
+            border-color: var(--accent-yellow);
+            background-color: #1F1D12;
+            box-shadow: 0 0 16px rgba(255, 209, 0, 0.28);
         }
 
         .card.full-span {
@@ -322,24 +329,42 @@
             display: block;
         }
 
-        .meter-screen {
+        /* Tombol Layar Mode yang Dapat Diklik */
+        .meter-screen-btn {
+            width: 100%;
             background: #000000;
-            border: 1px solid #333;
-            padding: 0.7rem 0.85rem;
+            border: 1px solid #444;
+            padding: 0.75rem 0.85rem;
             display: flex;
+            flex-direction: column;
             justify-content: center;
             align-items: center;
             text-align: center;
-            min-height: 48px;
+            min-height: 54px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .meter-screen-btn:hover {
+            border-color: var(--accent-yellow);
+            background-color: #191810;
         }
 
         /* Ukuran Teks Keterangan Rapi untuk Layar Mobile */
         .meter-readout {
             font-family: 'Oswald', sans-serif;
-            font-size: clamp(0.95rem, 3.6vw, 1.3rem);
+            font-size: clamp(1rem, 3.8vw, 1.35rem);
             color: var(--accent-yellow);
             letter-spacing: 0.04em;
             line-height: 1.25;
+            text-transform: uppercase;
+        }
+
+        .meter-hint {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 0.72rem;
+            color: var(--text-gray);
+            margin-top: 0.2rem;
         }
 
         .sim-btn {
@@ -603,7 +628,7 @@
                     <p>Dioperasikan menggunakan tombol <strong>"SELECT"</strong> (untuk mengganti tampilan) dan tombol <strong>"RESET"</strong> (untuk urutan sebaliknya atau mengatur ulang data) dengan pilihan menu berikut:</p>
                 </div>
 
-                <div class="card">
+                <div class="card" id="mfd-4a">
                     <div class="card-header">
                         <h3>4.a. Odometer (ODO)</h3>
                         <span class="badge">ODO</span>
@@ -611,7 +636,7 @@
                     <p>Mencatat total jarak tempuh kendaraan dan akan terkunci di angka 999.999 (tidak dapat di-reset).</p>
                 </div>
 
-                <div class="card">
+                <div class="card" id="mfd-4b">
                     <div class="card-header">
                         <h3>4.b. Tripmeter (TRIP 1 &amp; TRIP 2)</h3>
                         <span class="badge">TRIP</span>
@@ -619,7 +644,7 @@
                     <p>Mengukur jarak tempuh sejak terakhir kali di-reset, dan akan kembali menghitung dari awal setelah mencapai 9.999,9.</p>
                 </div>
 
-                <div class="card">
+                <div class="card" id="mfd-4c">
                     <div class="card-header">
                         <h3>4.c. Fuel Reserve Tripmeter (TRIP F)</h3>
                         <span class="badge warn">TRIP F</span>
@@ -627,7 +652,7 @@
                     <p>Muncul otomatis saat segmen bensin terakhir berkedip untuk menghitung jarak tempuh menggunakan bensin cadangan. Mode ini dapat di-reset secara manual atau otomatis hilang setelah mengisi ulang bensin dan menempuh jarak 5 km.</p>
                 </div>
 
-                <div class="card">
+                <div class="card" id="mfd-4d">
                     <div class="card-header">
                         <h3>4.d. Waktu</h3>
                         <span class="badge">CLOCK</span>
@@ -635,7 +660,7 @@
                     <p>Menggunakan format waktu 12 jam yang diatur melalui kombinasi tombol "SELECT" dan "RESET".</p>
                 </div>
 
-                <div class="card">
+                <div class="card" id="mfd-4e">
                     <div class="card-header">
                         <h3>4.e. Konsumsi Bahan Bakar Seketika</h3>
                         <span class="badge">INSTANT FUEL</span>
@@ -643,7 +668,7 @@
                     <p>Menampilkan konsumsi bensin secara real-time dalam satuan "km/L" atau "L/100 km" (menampilkan "_ ." jika kecepatan di bawah 10 km/jam).</p>
                 </div>
 
-                <div class="card">
+                <div class="card" id="mfd-4f">
                     <div class="card-header">
                         <h3>4.f. Konsumsi Bahan Bakar Rata-rata</h3>
                         <span class="badge">AVE FUEL</span>
@@ -651,7 +676,7 @@
                     <p>Menampilkan rata-rata konsumsi bensin ("AVE_ . km/L" atau "AVE_ . L/100 km") sejak terakhir kali di-reset.</p>
                 </div>
 
-                <div class="card">
+                <div class="card" id="mfd-4g">
                     <div class="card-header">
                         <h3>4.g. Kecepatan Rata-rata</h3>
                         <span class="badge">AVE SPEED</span>
@@ -659,7 +684,7 @@
                     <p>Menampilkan kecepatan rata-rata perjalanan ("AVE_ . km/h") sejak terakhir kali di-reset.</p>
                 </div>
 
-                <div class="card">
+                <div class="card" id="mfd-4h">
                     <div class="card-header">
                         <h3>4.h. Kecerahan Layar</h3>
                         <span class="badge">BACKLIGHT</span>
@@ -679,9 +704,10 @@
                         </div>
                         <button class="sim-btn" onclick="cycleMode(-1)">&lt; RESET</button>
                     </div>
-                    <div class="meter-screen">
-                        <div class="meter-readout" id="sim-title">ODOMETER</div>
-                    </div>
+                    <button type="button" class="meter-screen-btn" onclick="goToCurrentModeExplanation()">
+                        <span class="meter-readout" id="sim-title">ODOMETER</span>
+                        <span class="meter-hint">Klik tampilan di atas untuk lompat ke penjelasannya</span>
+                    </button>
                 </div>
             </div>
         </section>
@@ -836,24 +862,42 @@
             }
         }
 
-        // Daftar poin Multifunction Display pada Simulator
+        // Daftar poin Multifunction Display beserta ID kartu penjelasannya
         const meterModes = [
-            "ODOMETER",
-            "TRIP 1",
-            "TRIP 2",
-            "TRIP F",
-            "WAKTU",
-            "KONSUMSI BAHAN BAKAR SEKETIKA",
-            "KONSUMSI BAHAN BAKAR RATA-RATA",
-            "KECEPATAN RATA-RATA",
-            "KECERAHAN LAYAR"
+            { label: "ODOMETER", targetId: "mfd-4a" },
+            { label: "TRIP 1", targetId: "mfd-4b" },
+            { label: "TRIP 2", targetId: "mfd-4b" },
+            { label: "TRIP F", targetId: "mfd-4c" },
+            { label: "WAKTU", targetId: "mfd-4d" },
+            { label: "KONSUMSI BAHAN BAKAR SEKETIKA", targetId: "mfd-4e" },
+            { label: "KONSUMSI BAHAN BAKAR RATA-RATA", targetId: "mfd-4f" },
+            { label: "KECEPATAN RATA-RATA", targetId: "mfd-4g" },
+            { label: "KECERAHAN LAYAR", targetId: "mfd-4h" }
         ];
 
         let currentModeIndex = 0;
 
         function cycleMode(direction) {
             currentModeIndex = (currentModeIndex + direction + meterModes.length) % meterModes.length;
-            document.getElementById('sim-title').textContent = meterModes[currentModeIndex];
+            document.getElementById('sim-title').textContent = meterModes[currentModeIndex].label;
+        }
+
+        // Lompat ke kartu penjelasan sesuai mode yang sedang tampil di Simulator
+        function goToCurrentModeExplanation() {
+            const targetId = meterModes[currentModeIndex].targetId;
+            const targetCard = document.getElementById(targetId);
+            if (!targetCard) return;
+
+            // Hapus highlight sebelumnya jika ada
+            document.querySelectorAll('.card.card-highlight').forEach(c => c.classList.remove('card-highlight'));
+
+            // Gulir mulus ke kartu penjelasan & beri sorotan kuning
+            targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            targetCard.classList.add('card-highlight');
+
+            setTimeout(() => {
+                targetCard.classList.remove('card-highlight');
+            }, 2200);
         }
     </script>
 </body>

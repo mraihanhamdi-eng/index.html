@@ -274,28 +274,25 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 0.65rem;
+            gap: 0.75rem;
         }
 
-        /* Bingkai Bundar Presisi Mengikuti Lingkaran Bezel Perak Meter XSR 155 */
+        /* Wadah Gambar Bundar Meter XSR 155 */
         .sim-center-img {
-            width: 168px;
-            height: 168px;
+            width: 170px;
+            height: 170px;
             border-radius: 50%;
             overflow: hidden;
-            background-color: #000000;
-            box-shadow: 0 0 18px rgba(0, 0, 0, 0.85);
-            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             flex-shrink: 0;
         }
 
         .sim-center-img img {
             width: 100%;
             height: 100%;
-            object-fit: cover;
-            object-position: 50% 44%;
-            transform: scale(1.42);
-            transform-origin: 50% 44%;
+            object-fit: contain;
             display: block;
         }
 
@@ -310,7 +307,7 @@
             min-height: 48px;
         }
 
-        /* Ukuran Teks Keterangan Diperkecil & Rapi untuk Layar Mobile */
+        /* Ukuran Teks Keterangan Rapi untuk Layar Mobile */
         .meter-readout {
             font-family: 'Oswald', sans-serif;
             font-size: clamp(0.95rem, 3.6vw, 1.3rem);
@@ -599,7 +596,7 @@
 
                 <div class="card">
                     <div class="card-header">
-                        <h3>4.d. Jam (Clock)</h3>
+                        <h3>4.d. Waktu</h3>
                         <span class="badge">CLOCK</span>
                     </div>
                     <p>Menggunakan format waktu 12 jam yang diatur melalui kombinasi tombol "SELECT" dan "RESET".</p>
@@ -631,7 +628,7 @@
 
                 <div class="card">
                     <div class="card-header">
-                        <h3>4.h. Pengaturan Kecerahan Layar</h3>
+                        <h3>4.h. Kecerahan Layar</h3>
                         <span class="badge">BACKLIGHT</span>
                     </div>
                     <p>Menyediakan tiga tingkat kecerahan layar ("bL-01", "bL-02", atau "bL-03") yang hanya boleh diubah saat motor berhenti total.</p>
@@ -645,7 +642,7 @@
                     <div class="sim-control-row">
                         <button class="sim-btn" onclick="cycleMode(1)">SELECT &gt;</button>
                         <div class="sim-center-img">
-                            <img src="https://i.ibb.co.com/C5k8Lwx9/IMG-5751.jpg" alt="Multifunction Meter Yamaha XSR 155">
+                            <img src="https://i.ibb.co.com/Y48w7fBF/Untitled-Design-1-modified.png" alt="Multifunction Meter Yamaha XSR 155">
                         </div>
                         <button class="sim-btn" onclick="cycleMode(-1)">&lt; RESET</button>
                     </div>
@@ -795,17 +792,17 @@
             }
         }
 
-        // Daftar poin Multifunction Display pada Simulator (tanpa satuan)
+        // Daftar poin Multifunction Display pada Simulator
         const meterModes = [
             "ODOMETER",
             "TRIP 1",
             "TRIP 2",
             "TRIP F",
-            "JAM",
+            "WAKTU",
             "KONSUMSI BAHAN BAKAR SEKETIKA",
             "KONSUMSI BAHAN BAKAR RATA-RATA",
             "KECEPATAN RATA-RATA",
-            "PENGATURAN KECERAHAN LAYAR"
+            "KECERAHAN LAYAR"
         ];
 
         let currentModeIndex = 0;

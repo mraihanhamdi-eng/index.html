@@ -174,16 +174,6 @@
             grid-column: 1 / -1;
         }
 
-        .card.note-red {
-            border-color: var(--danger-red);
-            background-color: rgba(255, 59, 48, 0.06);
-        }
-
-        .card.note-red h3,
-        .card.note-red p {
-            color: var(--danger-red);
-        }
-
         .card-header {
             display: flex;
             justify-content: space-between;
@@ -196,6 +186,10 @@
             font-size: 1.18rem;
             color: var(--text-white);
             line-height: 1.25;
+        }
+
+        .card h3.title-red {
+            color: var(--danger-red);
         }
 
         .badge {
@@ -216,6 +210,10 @@
         .card p, .card ul {
             color: var(--text-gray);
             font-size: 0.9rem;
+        }
+
+        .card p.text-white {
+            color: var(--text-white);
         }
 
         .card ul {
@@ -512,12 +510,11 @@
                     <p>Menyala apabila terdeteksi masalah pada mesin atau sistem kontrol kendaraan lainnya.</p>
                 </div>
 
-                <div class="card note-red full-span">
+                <div class="card full-span">
                     <div class="card-header">
-                        <h3>CATATAN</h3>
-                        <span class="badge warn">SELF-CHECK</span>
+                        <h3 class="title-red">CATATAN</h3>
                     </div>
-                    <p>Lampu ini juga menyala selama beberapa detik saat kontak pertama kali diputar ke posisi on sebagai pengecekan fungsi.</p>
+                    <p class="text-white">Lampu ini juga menyala selama beberapa detik saat kontak pertama kali diputar ke posisi on sebagai pengecekan fungsi.</p>
                 </div>
             </div>
         </section>

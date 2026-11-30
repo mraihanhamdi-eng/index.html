@@ -174,6 +174,16 @@
             grid-column: 1 / -1;
         }
 
+        .card.note-red {
+            border-color: var(--danger-red);
+            background-color: rgba(255, 59, 48, 0.06);
+        }
+
+        .card.note-red h3,
+        .card.note-red p {
+            color: var(--danger-red);
+        }
+
         .card-header {
             display: flex;
             justify-content: space-between;
@@ -491,7 +501,7 @@
                         <h3>2.d. Lampu Peringatan Suhu Cairan Pendingin</h3>
                         <span class="badge warn">COOLANT TEMP</span>
                     </div>
-                    <p>Menyala jika mesin mengalami overheating, sehingga mesin harus segera dimatikan dan dibiarkan dingin. Lampu ini juga menyala selama beberapa detik saat kontak pertama kali diputar ke posisi on sebagai pengecekan fungsi.</p>
+                    <p>Menyala jika mesin mengalami overheating, sehingga mesin harus segera dimatikan dan dibiarkan dingin.</p>
                 </div>
 
                 <div class="card">
@@ -499,7 +509,15 @@
                         <h3>2.e. Lampu Peringatan Gangguan Mesin</h3>
                         <span class="badge warn">ENGINE TROUBLE</span>
                     </div>
-                    <p>Menyala apabila terdeteksi masalah pada mesin atau sistem kontrol kendaraan lainnya. Lampu ini turut menyala sesaat ketika kendaraan baru dihidupkan.</p>
+                    <p>Menyala apabila terdeteksi masalah pada mesin atau sistem kontrol kendaraan lainnya.</p>
+                </div>
+
+                <div class="card note-red full-span">
+                    <div class="card-header">
+                        <h3>CATATAN</h3>
+                        <span class="badge warn">SELF-CHECK</span>
+                    </div>
+                    <p>Lampu ini juga menyala selama beberapa detik saat kontak pertama kali diputar ke posisi on sebagai pengecekan fungsi.</p>
                 </div>
             </div>
         </section>

@@ -40,7 +40,7 @@
         }
 
         /* Typography Maskulin */
-        h1, h2, h3, .badge, .nav-btn {
+        h1, h2, h3, .badge, .nav-btn, .video-sub-title {
             font-family: 'Oswald', sans-serif;
             text-transform: uppercase;
             letter-spacing: 0.04em;
@@ -259,7 +259,7 @@
             opacity: 0.8;
         }
 
-        /* Slot Video Tunggal (YouTube Shorts Responsif) */
+        /* Slot Video Tunggal & Ganda (YouTube Shorts Responsif) */
         .single-media-box {
             background-color: #0D0D0D;
             border: 1px solid #262626;
@@ -268,6 +268,34 @@
             display: flex;
             flex-direction: column;
             gap: 0.85rem;
+        }
+
+        .card-video-slot {
+            margin-top: 0.85rem;
+        }
+
+        .dual-video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1rem;
+            margin-top: 0.95rem;
+        }
+
+        .video-item-box {
+            background-color: #0D0D0D;
+            border: 1px solid #262626;
+            padding: 0.85rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+        }
+
+        .video-sub-title {
+            font-size: 0.92rem;
+            color: var(--accent-yellow);
+            border-left: 3px solid var(--accent-yellow);
+            padding-left: 0.5rem;
+            line-height: 1.25;
         }
 
         .yt-shorts-wrapper {
@@ -620,30 +648,67 @@
         <section class="section-block" id="bagian-mfd" data-category="mfd">
             <h2 class="section-title">4. Multifunction Display</h2>
             <div class="grid">
+                <!-- PENGOPERASIAN TOMBOL -->
                 <div class="card full-span">
                     <div class="card-header">
                         <h3>Pengoperasian Tombol</h3>
                         <span class="badge">SELECT &amp; RESET</span>
                     </div>
                     <p>Dioperasikan menggunakan tombol <strong>"SELECT"</strong> (untuk mengganti tampilan) dan tombol <strong>"RESET"</strong> (untuk urutan sebaliknya atau mengatur ulang data) dengan pilihan menu berikut:</p>
+                    <div class="card-video-slot">
+                        <div class="yt-shorts-wrapper">
+                            <iframe
+                                src="https://www.youtube.com/embed/mKnHkigbCzc"
+                                title="Pengoperasian Tombol Multifunction Display Yamaha XSR 155"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
                 </div>
 
+                <!-- 4.A. ODOMETER (ODO) -->
                 <div class="card" id="mfd-4a">
                     <div class="card-header">
                         <h3>4.a. Odometer (ODO)</h3>
                         <span class="badge">ODO</span>
                     </div>
                     <p>Mencatat total jarak tempuh kendaraan dan akan terkunci di angka 999.999 (tidak dapat di-reset).</p>
+                    <div class="card-video-slot">
+                        <div class="yt-shorts-wrapper">
+                            <iframe
+                                src="https://www.youtube.com/embed/OTiPe-K9YSU"
+                                title="Odometer (ODO) Yamaha XSR 155"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
                 </div>
 
+                <!-- 4.B. TRIPMETER (TRIP 1 & TRIP 2) -->
                 <div class="card" id="mfd-4b">
                     <div class="card-header">
                         <h3>4.b. Tripmeter (TRIP 1 &amp; TRIP 2)</h3>
                         <span class="badge">TRIP</span>
                     </div>
                     <p>Mengukur jarak tempuh sejak terakhir kali di-reset, dan akan kembali menghitung dari awal setelah mencapai 9.999,9.</p>
+                    <div class="card-video-slot">
+                        <div class="yt-shorts-wrapper">
+                            <iframe
+                                src="https://www.youtube.com/embed/heEIeF6Reik"
+                                title="Tripmeter (TRIP 1 & TRIP 2) Yamaha XSR 155"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
                 </div>
 
+                <!-- 4.C. FUEL RESERVE TRIPMETER (TRIP F) -->
                 <div class="card" id="mfd-4c">
                     <div class="card-header">
                         <h3>4.c. Fuel Reserve Tripmeter (TRIP F)</h3>
@@ -652,44 +717,102 @@
                     <p>Muncul otomatis saat segmen bensin terakhir berkedip untuk menghitung jarak tempuh menggunakan bensin cadangan. Mode ini dapat di-reset secara manual atau otomatis hilang setelah mengisi ulang bensin dan menempuh jarak 5 km.</p>
                 </div>
 
+                <!-- 4.D. WAKTU -->
                 <div class="card" id="mfd-4d">
                     <div class="card-header">
                         <h3>4.d. Waktu</h3>
                         <span class="badge">CLOCK</span>
                     </div>
                     <p>Menggunakan format waktu 12 jam yang diatur melalui kombinasi tombol "SELECT" dan "RESET".</p>
-                </div>
-
-                <div class="card" id="mfd-4e">
-                    <div class="card-header">
-                        <h3>4.e. Konsumsi Bahan Bakar Seketika</h3>
-                        <span class="badge">INSTANT FUEL</span>
+                    <div class="card-video-slot">
+                        <div class="yt-shorts-wrapper">
+                            <iframe
+                                src="https://www.youtube.com/embed/ntMH0xlRvcM"
+                                title="Pengaturan Waktu Yamaha XSR 155"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
                     </div>
-                    <p>Menampilkan konsumsi bensin secara real-time dalam satuan "km/L" atau "L/100 km" (menampilkan "_ ." jika kecepatan di bawah 10 km/jam).</p>
                 </div>
 
-                <div class="card" id="mfd-4f">
+                <!-- 4.E. & 4.F. KONSUMSI BAHAN BAKAR SEKETIKA & RATA-RATA (DIGABUNG) -->
+                <div class="card full-span" id="mfd-4ef">
                     <div class="card-header">
-                        <h3>4.f. Konsumsi Bahan Bakar Rata-rata</h3>
-                        <span class="badge">AVE FUEL</span>
+                        <h3>4.e. Konsumsi Bahan Bakar Seketika &amp; 4.f. Konsumsi Bahan Bakar Rata-rata</h3>
+                        <span class="badge">INSTANT &amp; AVE FUEL</span>
                     </div>
-                    <p>Menampilkan rata-rata konsumsi bensin ("AVE_ . km/L" atau "AVE_ . L/100 km") sejak terakhir kali di-reset.</p>
+                    <p style="margin-bottom: 0.45rem;"><strong>4.e. Konsumsi Bahan Bakar Seketika:</strong> Menampilkan konsumsi bensin secara real-time dalam satuan "km/L" atau "L/100 km" (menampilkan "_ ." jika kecepatan di bawah 10 km/jam).</p>
+                    <p><strong>4.f. Konsumsi Bahan Bakar Rata-rata:</strong> Menampilkan rata-rata konsumsi bensin ("AVE_ . km/L" atau "AVE_ . L/100 km") sejak terakhir kali di-reset.</p>
+
+                    <div class="dual-video-grid">
+                        <div class="video-item-box">
+                            <div class="video-sub-title">Deskripsi Konsumsi Bahan Bakar</div>
+                            <div class="yt-shorts-wrapper">
+                                <iframe
+                                    src="https://www.youtube.com/embed/_nto_iPgotI"
+                                    title="Deskripsi Konsumsi Bahan Bakar Yamaha XSR 155"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allowfullscreen>
+                                </iframe>
+                            </div>
+                        </div>
+
+                        <div class="video-item-box">
+                            <div class="video-sub-title">2 Macam Satuan Konsumsi Bahan Bakar</div>
+                            <div class="yt-shorts-wrapper">
+                                <iframe
+                                    src="https://www.youtube.com/embed/L4r2bgFxY2M"
+                                    title="2 Macam Satuan Konsumsi Bahan Bakar Yamaha XSR 155"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allowfullscreen>
+                                </iframe>
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
+                <!-- 4.G. KECEPATAN RATA-RATA -->
                 <div class="card" id="mfd-4g">
                     <div class="card-header">
                         <h3>4.g. Kecepatan Rata-rata</h3>
                         <span class="badge">AVE SPEED</span>
                     </div>
                     <p>Menampilkan kecepatan rata-rata perjalanan ("AVE_ . km/h") sejak terakhir kali di-reset.</p>
+                    <div class="card-video-slot">
+                        <div class="yt-shorts-wrapper">
+                            <iframe
+                                src="https://www.youtube.com/embed/k3nHnfaoNVg"
+                                title="Kecepatan Rata-rata Yamaha XSR 155"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
                 </div>
 
+                <!-- 4.H. KECERAHAN LAYAR -->
                 <div class="card" id="mfd-4h">
                     <div class="card-header">
                         <h3>4.h. Kecerahan Layar</h3>
                         <span class="badge">BACKLIGHT</span>
                     </div>
                     <p>Menyediakan tiga tingkat kecerahan layar ("bL-01", "bL-02", atau "bL-03") yang hanya boleh diubah saat motor berhenti total.</p>
+                    <div class="card-video-slot">
+                        <div class="yt-shorts-wrapper">
+                            <iframe
+                                src="https://www.youtube.com/embed/k18QBFuqrro"
+                                title="Pengaturan Kecerahan Layar Yamaha XSR 155"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
                 </div>
             </div>
 
@@ -706,7 +829,7 @@
                     </div>
                     <button type="button" class="meter-screen-btn" onclick="goToCurrentModeExplanation()">
                         <span class="meter-readout" id="sim-title">ODOMETER</span>
-                        <span class="meter-hint">Klik tampilan di atas untuk lompat ke penjelasannya</span>
+                        <span class="meter-hint">Klik di sini untuk kembali ke penjelasan</span>
                     </button>
                 </div>
             </div>
@@ -869,8 +992,8 @@
             { label: "TRIP 2", targetId: "mfd-4b" },
             { label: "TRIP F", targetId: "mfd-4c" },
             { label: "WAKTU", targetId: "mfd-4d" },
-            { label: "KONSUMSI BAHAN BAKAR SEKETIKA", targetId: "mfd-4e" },
-            { label: "KONSUMSI BAHAN BAKAR RATA-RATA", targetId: "mfd-4f" },
+            { label: "KONSUMSI BAHAN BAKAR SEKETIKA", targetId: "mfd-4ef" },
+            { label: "KONSUMSI BAHAN BAKAR RATA-RATA", targetId: "mfd-4ef" },
             { label: "KECEPATAN RATA-RATA", targetId: "mfd-4g" },
             { label: "KECERAHAN LAYAR", targetId: "mfd-4h" }
         ];

@@ -709,12 +709,40 @@
                 </div>
 
                 <!-- 4.C. FUEL RESERVE TRIPMETER (TRIP F) -->
-                <div class="card" id="mfd-4c">
+                <div class="card full-span" id="mfd-4c">
                     <div class="card-header">
                         <h3>4.c. Fuel Reserve Tripmeter (TRIP F)</h3>
                         <span class="badge warn">TRIP F</span>
                     </div>
                     <p>Muncul otomatis saat segmen bensin terakhir berkedip untuk menghitung jarak tempuh menggunakan bensin cadangan. Mode ini dapat di-reset secara manual atau otomatis hilang setelah mengisi ulang bensin dan menempuh jarak 5 km.</p>
+
+                    <div class="dual-video-grid">
+                        <div class="video-item-box">
+                            <div class="video-sub-title">Tetap Tenang di Jalan</div>
+                            <div class="yt-shorts-wrapper">
+                                <iframe
+                                    src="https://www.youtube.com/embed/6gNE-LBjt7M"
+                                    title="Tetap Tenang di Jalan - TRIP F Yamaha XSR 155"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allowfullscreen>
+                                </iframe>
+                            </div>
+                        </div>
+
+                        <div class="video-item-box">
+                            <div class="video-sub-title">Jarak Maksimum</div>
+                            <div class="yt-shorts-wrapper">
+                                <iframe
+                                    src="https://www.youtube.com/embed/lIXdGuoWokU"
+                                    title="Jarak Maksimum - TRIP F Yamaha XSR 155"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allowfullscreen>
+                                </iframe>
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
                 <!-- 4.D. WAKTU -->
@@ -737,14 +765,14 @@
                     </div>
                 </div>
 
-                <!-- 4.E. & 4.F. KONSUMSI BAHAN BAKAR SEKETIKA & RATA-RATA (DIGABUNG) -->
-                <div class="card full-span" id="mfd-4ef">
+                <!-- 4.E. KONSUMSI BAHAN BAKAR SEKETIKA & RATA-RATA -->
+                <div class="card full-span" id="mfd-4e">
                     <div class="card-header">
-                        <h3>4.e. Konsumsi Bahan Bakar Seketika &amp; 4.f. Konsumsi Bahan Bakar Rata-rata</h3>
+                        <h3>4.e. Konsumsi Bahan Bakar Seketika &amp; Rata-rata</h3>
                         <span class="badge">INSTANT &amp; AVE FUEL</span>
                     </div>
-                    <p style="margin-bottom: 0.45rem;"><strong>4.e. Konsumsi Bahan Bakar Seketika:</strong> Menampilkan konsumsi bensin secara real-time dalam satuan "km/L" atau "L/100 km" (menampilkan "_ ." jika kecepatan di bawah 10 km/jam).</p>
-                    <p><strong>4.f. Konsumsi Bahan Bakar Rata-rata:</strong> Menampilkan rata-rata konsumsi bensin ("AVE_ . km/L" atau "AVE_ . L/100 km") sejak terakhir kali di-reset.</p>
+                    <p style="margin-bottom: 0.45rem;"><strong>4.e.i. Konsumsi Bahan Bakar Seketika:</strong> Menampilkan konsumsi bensin secara real-time dalam satuan "km/L" atau "L/100 km" (menampilkan "_ ." jika kecepatan di bawah 10 km/jam).</p>
+                    <p><strong>4.e.ii. Konsumsi Bahan Bakar Rata-rata:</strong> Menampilkan rata-rata konsumsi bensin ("AVE_ . km/L" atau "AVE_ . L/100 km") sejak terakhir kali di-reset.</p>
 
                     <div class="dual-video-grid">
                         <div class="video-item-box">
@@ -775,10 +803,10 @@
                     </div>
                 </div>
 
-                <!-- 4.G. KECEPATAN RATA-RATA -->
-                <div class="card" id="mfd-4g">
+                <!-- 4.F. KECEPATAN RATA-RATA -->
+                <div class="card" id="mfd-4f">
                     <div class="card-header">
-                        <h3>4.g. Kecepatan Rata-rata</h3>
+                        <h3>4.f. Kecepatan Rata-rata</h3>
                         <span class="badge">AVE SPEED</span>
                     </div>
                     <p>Menampilkan kecepatan rata-rata perjalanan ("AVE_ . km/h") sejak terakhir kali di-reset.</p>
@@ -795,10 +823,10 @@
                     </div>
                 </div>
 
-                <!-- 4.H. KECERAHAN LAYAR -->
-                <div class="card" id="mfd-4h">
+                <!-- 4.G. KECERAHAN LAYAR -->
+                <div class="card" id="mfd-4g">
                     <div class="card-header">
-                        <h3>4.h. Kecerahan Layar</h3>
+                        <h3>4.g. Kecerahan Layar</h3>
                         <span class="badge">BACKLIGHT</span>
                     </div>
                     <p>Menyediakan tiga tingkat kecerahan layar ("bL-01", "bL-02", atau "bL-03") yang hanya boleh diubah saat motor berhenti total.</p>
@@ -992,10 +1020,10 @@
             { label: "TRIP 2", targetId: "mfd-4b" },
             { label: "TRIP F", targetId: "mfd-4c" },
             { label: "WAKTU", targetId: "mfd-4d" },
-            { label: "KONSUMSI BAHAN BAKAR SEKETIKA", targetId: "mfd-4ef" },
-            { label: "KONSUMSI BAHAN BAKAR RATA-RATA", targetId: "mfd-4ef" },
-            { label: "KECEPATAN RATA-RATA", targetId: "mfd-4g" },
-            { label: "KECERAHAN LAYAR", targetId: "mfd-4h" }
+            { label: "KONSUMSI BAHAN BAKAR SEKETIKA", targetId: "mfd-4e" },
+            { label: "KONSUMSI BAHAN BAKAR RATA-RATA", targetId: "mfd-4e" },
+            { label: "KECEPATAN RATA-RATA", targetId: "mfd-4f" },
+            { label: "KECERAHAN LAYAR", targetId: "mfd-4g" }
         ];
 
         let currentModeIndex = 0;
